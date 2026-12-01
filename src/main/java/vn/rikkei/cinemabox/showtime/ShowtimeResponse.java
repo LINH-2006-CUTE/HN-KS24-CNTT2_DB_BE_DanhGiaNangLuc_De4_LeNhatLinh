@@ -7,7 +7,7 @@ import java.time.LocalDateTime;
 public record ShowtimeResponse(
         Long id,
         String roomName,
-        @JsonFormat(pattern = "yyyy-MM-dd") LocalDateTime startTime,
+        @JsonFormat(pattern = "yyyy-MM-dd'T'HH:mm:ss") LocalDateTime startTime,
         Long price,
         Integer availableSeats) {
 
